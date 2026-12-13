@@ -13,4 +13,6 @@ Il sito è pubblicato al link:
 
 <p align="center">
   <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://orientamentobarsanti.github.io/coding/" alt="QR Code del sito" />
+  <br />
+  <em> Oppure Inquadra il QR code per visitare il sito</em>
 </p>
