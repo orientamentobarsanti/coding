@@ -1,0 +1,7 @@
+{
+  "name": "coding",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
