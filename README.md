@@ -6,7 +6,11 @@ Un sito vetrina che mostra il coding con Minecraft ed altro relativo alla scuola
 
 ---
 
-## 📱 Gioca o Installa Subito (Sempre Aggiornato)
+## 📱 Visualizza sito
 
 Il sito è pubblicato al link: 
 [https://orientamentobarsanti.github.io/coding/](https://orientamentobarsanti.github.io/coding/)
+
+<p align="center">
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://orientamentobarsanti.github.io/coding/" alt="QR Code del sito" />
+</p>
