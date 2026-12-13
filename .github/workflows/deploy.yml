@@ -30,18 +30,17 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # Compila la web app Ionic in modalità produzione impostando il percorso base per GitHub Pages
-      - name: Build Ionic Web App
-        run: npx ionic build --prod -- --base-href=/coding/
+      # Richiama lo script "build" del tuo package.json passando i parametri per GitHub Pages
+      - name: Build Web App
+        run: npm run build -- --configuration production --base-href=/coding/
 
-      # Evita errori 404 quando si ricarica una pagina interna (routing Angular)
+      # Evita errori 404 al ricaricamento delle rotte interne
       - name: Copy index.html to 404.html
         run: cp www/index.html www/404.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # La cartella di output standard di Ionic è 'www'
           path: www/
 
   deploy:
