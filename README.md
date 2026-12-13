@@ -9,3 +9,4 @@ Un sito vetrina che mostra il coding con Minecraft ed altro relativo alla scuola
 ## 📱 Gioca o Installa Subito (Sempre Aggiornato)
 
 Il sito è pubblicato al link: 
+[https://orientamentobarsanti.github.io/coding/](https://orientamentobarsanti.github.io/coding/)
